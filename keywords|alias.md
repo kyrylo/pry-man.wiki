@@ -2,7 +2,7 @@ Makes synonyms of methods. This is *not* similar to {Module#alias_method}.
 This is a keyword, and not a method call. Note that there's no comma in between
 the arguments. The call is happening at compile-time.
 
-``` Basic usage
+```
 def old_name
   2015
 end
