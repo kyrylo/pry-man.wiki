@@ -10,5 +10,5 @@ the arguments. The call is happening at compile-time.
 
     new_name #=> 2015
 
-Execute also: ? Module#alias_method
-See also: [alias_method_chain](http://goo.gl/sGofKl)
+* Execute also: ? Module#alias_method
+* See also: [alias_method_chain](http://goo.gl/sGofKl)
