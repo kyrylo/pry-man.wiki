@@ -9,14 +9,6 @@ the arguments. The call is happening at compile-time.
     alias new_name old_name
 
     new_name #=> 2015
-##### Decorators
-    alias orig_foo foo
-    def foo
-      4 + orig_foo
-    end
-  
-    foo #=> 7
 
-  # See also Rails's alias_method_chain for a formalization of this idiom.
-
-See also: http://kresimirbojcic.com/2011/12/01/decorators-in-ruby.html
+Execute also: ? Module#alias_method
+See also: [alias_method_chain](http://goo.gl/sGofKl)
