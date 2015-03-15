@@ -9,7 +9,7 @@ the arguments. The call is happening at compile-time.
     alias new_name old_name
 
     new_name #=> 2015
-@example Decorators
+##### Decorators
     alias orig_foo foo
     def foo
       4 + orig_foo
