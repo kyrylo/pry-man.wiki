@@ -3,12 +3,12 @@ This is a keyword, and not a method call. Note that there's no comma in between
 the arguments. The call is happening at compile-time.
 
 ``` Basic usage
-def old_name
-  2015
-end
-alias new_name old_name
+  def old_name
+    2015
+  end
+  alias new_name old_name
 
-new_name #=> 2015
+  new_name #=> 2015
 ```
 
 * Execute also: ? Module#alias_method
