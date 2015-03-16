@@ -1,0 +1,4 @@
+Introduces a branch in a conditional (if or unless) statement. Such a statement
+can contain any number of elsif branches, including zero.
+
+* Execute also: ? else
