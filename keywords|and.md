@@ -9,9 +9,16 @@ are true.
 ```
 
 The `and` operator is lower precedence operator than `&&`, so
-  `an_expression and another_expression`
+
+```
+  an_expression and another_expression
+```
+
 is roughly equivalent to
-  `(an_expression) && (another_expression)`.
+
+```
+  (an_expression) && (another_expression)
+```
 
 ``` Precedence
   true and not false #=> true
