@@ -17,6 +17,6 @@ block.
 
    x = loop do break 3 end
    p x
-   # ⇒ 3
+   # => 3
 
 * Execute also: ? next
