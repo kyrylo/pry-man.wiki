@@ -21,5 +21,6 @@ is roughly equivalent to
 ```
 
 * Execute also: ? &&
+* See also: [difference between "and", "&&", "or", "and"](http://goo.gl/n9zfSe)
 * See also: [operator precedence](http://goo.gl/mXYHgu)
 
