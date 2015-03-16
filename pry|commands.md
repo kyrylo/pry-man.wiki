@@ -46,7 +46,7 @@ commands from being run:
    pry(main)>  ls
    => "hello"
 
-# The help command
+## The help command
 
 The help command outputs a list of all commands currently defined in Pry, along
 with a short description of what that command does:
@@ -61,7 +61,7 @@ with a short description of what that command does:
 The help command can also be used to show more details about each individual
 command.
 
-# The command prefix
+## The command prefix
 
 As stated above, command evaluation takes precedence over normal Ruby code
 execution. This precedence order should not normally be an issue, but if turns
@@ -107,7 +107,7 @@ Example:
    locals: _  _ex_  _pry_  _in_  _out_  _file_  _dir_
    pry(main)>
 
-# Command Interpolation
+## Command Interpolation
 
 As discussed cursorily in accessing the system shell you can directly
 interpolate Ruby code into commands through the use of the standard `#{}`
@@ -142,7 +142,7 @@ This is particularly useful when combined with Pry's special locals:
    ...
    ...
 
-# Custom commands
+## Custom commands
 
 It is of course possible to add commands to Pry itself, either at runtime or in
 your `~/.pryrc`, for a full guide to the various possibilities, see the `custom
@@ -200,7 +200,7 @@ Now let's see how it's used:
    pry(main)* end
    => nil
 
-# Command sets
+## Command sets
 
 Internally, commands are organised into command sets; and once you've mastered
 the basics of creating your own commands, you'll want to start organising them.
