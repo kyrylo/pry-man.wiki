@@ -1,4 +1,4 @@
-Boolean conjunction. Only evaluates to `true` if both its left and right side
+Boolean conjunction. Only evaluates to true if both its left and right side
 are true.
 
 ``` Truth table
@@ -8,7 +8,7 @@ are true.
   false and false #=> false
 ```
 
-The `and` operator is lower precedence operator than `&&`, so
+The and operator is lower precedence operator than &&, so
 
 ```
   an_expression and another_expression
