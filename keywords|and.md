@@ -17,7 +17,7 @@ is roughly equivalent to
   true and not false #=> true
   true && not false #=> SyntaxError
   a = true and false; a #=> true
-  a = true && false; a ⇒ false
+  a = true && false; a #=> false
 ```
 
 * Execute also: ? &&
