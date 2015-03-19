@@ -1,1 +1,1 @@
-In in-place-edit mode, this variable holds the extension, otherwise nil.
+If in-place-edit mode, this variable holds the extension, otherwise nil.
